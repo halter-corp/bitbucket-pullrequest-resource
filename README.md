@@ -108,4 +108,3 @@ Update the build status of pull request with desired state.
 * `name`: *Required.* The name of the build result.
 
 * `description`: *Optional.* Description of the build result.
-
