@@ -24,8 +24,7 @@ resource_types:
 
 * `repository`: *Required.* BitBucket repository.
 
-* `git`: *Required.* configuration is based on the [Git resource](https://github.com/concourse/git-resource). The branch configuration from the original resource is ignored. 
-
+* `git`: *Required.* configuration is based on the [Git resource](https://github.com/concourse/git-resource). The branch configuration from the original resource is ignored.
 
 ### Example
 
@@ -89,12 +88,12 @@ jobs:
 Open pull requests against the chosen repository are fetched from BitBucket. If
 new commits get added to the pull request a new version will be emitted.
 
-### `in`: Clone the repository, at the given ref.
+### `in`: Clone the repository, at the given ref
 
 Clones the repository to the destination, and locks it down to a given ref.
 It will return the same given ref as version.
 
-### `out`: Update build status of pull request.
+### `out`: Update build status of pull request
 
 Update the build status of pull request with desired state.
 
@@ -108,4 +107,3 @@ Update the build status of pull request with desired state.
 * `name`: *Required.* The name of the build result.
 
 * `description`: *Optional.* Description of the build result.
-
